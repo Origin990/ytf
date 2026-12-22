@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="16%" align="center" src="https://gh.gitwarp.top/https://github.com/Origin990/ytf/blob/main/OriginliveTV/2.0logo.png" alt="logo">
+  <img width="16%" align="center" src="https://gh-proxy.org/https://github.com/Origin990/ytf/blob/main/OriginliveTV/2.0logo.png" alt="logo">
 </p>
 <h1 align="center">
   起源电视
@@ -16,7 +16,7 @@
 
 本项目（起源电视）是个人为了兴趣而开发，仅用于学习和测试。 所用API皆从官方网站收集，不提供任何破解内容。
 
-基于原项目二次开发的软件本体仅为本地家庭用户提供，如你需要在本地电视安装，请转到原项目：[mytv-android](https://github.com/yaoxieyoulei/mytv-android)
+基于原项目二次开发的软件本体仅为本地家庭用户提供，该版本未得到原作者的正式支持。如果您使用此版本但不知道这是非官方版本，或需要在本地电视上安装，请转到官方[yaoxieyoulei/mytv-android](https://github.com/yaoxieyoulei/mytv-android)
 
 ## 使用（1.0）
 
